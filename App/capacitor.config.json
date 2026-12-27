@@ -1,0 +1,34 @@
+{
+	"appId": "au.com.magnumsports.magnumsolver",
+	"appName": "Magnum Ballistics",
+	"webDir": "www",
+	"backgroundColor": "#FFFFFF",
+	"server": {
+		"hostname": "appassets.local",
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": false,
+		"webContentsDebuggingEnabled": false
+	},
+	"ios": {
+		"contentInset": "always",
+		"allowsLinkPreview": false,
+		"scrollEnabled": true,
+		"backgroundColor": "#FFFFFF"
+	},
+	"plugins": {
+		"SystemBars": {
+			"insetsHandling": "native",
+			"style": "LIGHT"
+		}
+	},
+	"packageClassList": [
+		"BluetoothLe",
+		"CAPBrowserPlugin",
+		"HapticsPlugin",
+		"PreferencesPlugin",
+		"SharePlugin",
+		"FilesystemPlugin"
+	]
+}
